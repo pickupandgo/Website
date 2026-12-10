@@ -21,11 +21,16 @@ import { GrievancePage } from './pages/GrievancePage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    const section = hash ? document.getElementById(hash.slice(1)) : null;
+    if (section) {
+      section.scrollIntoView();
+      return;
+    }
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-  }, [pathname]);
+  }, [pathname, hash]);
 
   return null;
 }

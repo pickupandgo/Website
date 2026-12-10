@@ -22,8 +22,6 @@ export function PrivacyPage() {
             <span>Last Updated: {siteConfig.policies.privacyLastUpdated}</span>
             <span>·</span>
             <span>Operated by {siteConfig.legalBusinessName}</span>
-            <span>·</span>
-            <span className="text-emerald-700 font-bold">Public · Apple App Store Compliant</span>
           </div>
         </div>
       </section>
@@ -72,7 +70,7 @@ export function PrivacyPage() {
                 <strong className="text-[#181c20]">Shippers & Consignees:</strong> We collect precise or approximate geolocation coordinates for designated pickup loading bays and successive delivery drop stations to compute optimal routing trajectories across Jodhpur.
               </p>
               <p className="mt-2">
-                <strong className="text-[#181c20]">Driver-Partners:</strong> While a driver-partner is active or executing an assigned consignment trip, the application collects foreground and background location data from their device. This telemetry is strictly used to display real-time transit vectors to the consignor, calculate accurate arrival ETAs, and power route milestones. Location tracking ceases once the final drop station is signed off.
+                <strong className="text-[#181c20]">Driver-Partners:</strong> MultipleRide Partner uses precise location for nearby trip requests, navigation, estimated arrival times and live delivery tracking. It sends location to the trip service while you are online or have an active trip, including when the app is minimized or the screen is locked. The assigned customer can see your location during their delivery. Sharing stops when you sign out or go offline with no active trip.
               </p>
             </div>
 
@@ -99,7 +97,7 @@ export function PrivacyPage() {
                 7. Trip & Waybill Information
               </h2>
               <p>
-                We generate digital waybills containing unique identifiers (e.g. WB-JDH-XXXX-X), departure timestamps, drop completion timestamps, mileage calculations, and delivery receipts (including digital signatures and one-time passwords).
+                We record booking and trip identifiers, departure and completion times, distances and delivery verification results. A delivery photo captured by the driver-partner may be stored as proof of handover.
               </p>
             </div>
 
@@ -108,7 +106,10 @@ export function PrivacyPage() {
                 8. Payment Information
               </h2>
               <p>
-                Digital payment transactions are processed securely through certified third-party payment gateways and aggregators. MultipleRide does not store complete debit/credit card numbers or banking passwords on its servers. We retain only transaction reference numbers, amounts, and settlement statuses for tax and invoicing records.
+                Third-party payment providers process digital transactions. We keep transaction references, amounts and settlement statuses for payments, accounting and reconciliation. MultipleRide does not store complete debit or credit card numbers or banking passwords.
+              </p>
+              <p className="mt-2">
+                When bank linking is available and a driver-partner uses it, we send the account holder name, bank account number and IFSC to our payout provider to verify and register the payout destination. We retain the holder name, IFSC, masked account reference, and verification and payout records.
               </p>
             </div>
 
@@ -185,19 +186,23 @@ export function PrivacyPage() {
                 15. Data Retention
               </h2>
               <p>
-                We retain account credentials for as long as your account remains active. Trip records, waybills, and financial invoices are retained for the statutory period mandated under Indian commercial, accounting, and tax legislation.
+                We retain account and verification information to operate and secure accounts. After a verified deletion request is fulfilled, we retain only records needed for legitimate obligations such as tax, accounting, disputes, security or fraud prevention. The records retained and their retention period depend on the obligation involved.
               </p>
             </div>
 
-            <div>
+            <div id="account-deletion" className="scroll-mt-24">
               <h2 className="font-headline text-lg sm:text-xl font-bold text-[#181c20] mb-2">
-                16. Account Deletion (Apple Requirement)
+                16. Account Deletion
               </h2>
               <p>
-                You retain the right to delete your MultipleRide account at any time directly through the mobile application settings or via our dedicated web portal at{' '}
+                You can request deletion of your MultipleRide account and its associated data through our{' '}
                 <Link to="/delete-account" className="text-[#544ec2] font-bold underline">
-                  /delete-account
-                </Link>. Upon verified submission, your personal profile, credentials, and non-statutory records are permanently purged from active databases.
+                  account deletion page
+                </Link>{' '}or by emailing{' '}
+                <a href={`mailto:${siteConfig.grievanceOfficer.email}`} className="text-[#544ec2] font-bold underline">{siteConfig.grievanceOfficer.email}</a>.
+              </p>
+              <p className="mt-2">
+                In supported versions of MultipleRide Partner, the request option is under Account → Settings → Delete account. Provide your registered phone number or email and specify Customer or Partner. Support verifies ownership, confirms the scope of the request and explains any records that must be retained.
               </p>
             </div>
 
