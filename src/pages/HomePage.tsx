@@ -615,6 +615,14 @@ export function HomePage() {
                     <span>Become a Driver-Partner</span>
                     <span className="material-symbols-outlined text-[18px]">arrow_forward</span>
                   </Link>
+                  <a
+                    href={siteConfig.driverApkDownloadUrl}
+                    download
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-[#ffffff]/40 text-[#ffffff] font-headline text-xs font-bold hover:bg-[#ffffff]/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white transition-colors"
+                  >
+                    <span className="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                    <span>Download Driver APK</span>
+                  </a>
                   <span className="text-xs text-[#ffffff]/70">Commercial vehicle required • Verified documents</span>
                 </div>
               </div>

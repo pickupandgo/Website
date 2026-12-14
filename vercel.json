@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/(.*)\\.apk",
+      "source": "/Multiple-Ride-Customer-Release.apk",
       "headers": [
         {
           "key": "Content-Type",
@@ -10,6 +10,19 @@
         {
           "key": "Content-Disposition",
           "value": "attachment; filename=\"Multiple-Ride-Customer-Release.apk\""
+        }
+      ]
+    },
+    {
+      "source": "/MultipleRide-Partner-1.1-v7.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"MultipleRide-Partner-1.1-v7.apk\""
         }
       ]
     }

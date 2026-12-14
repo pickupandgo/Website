@@ -19,6 +19,7 @@ export const siteConfig = {
   googlePlayUrl: import.meta.env.VITE_GOOGLE_PLAY_URL || 'https://play.google.com/store/apps/details?id=com.multipleride.customer&pcampaignid=web_share',
   apkDownloadUrl: '/Multiple-Ride-Customer-Release.apk',
   apkFileName: 'Multiple-Ride-Customer-Release.apk',
+  driverApkDownloadUrl: '/MultipleRide-Partner-1.1-v7.apk',
   
   grievanceOfficer: {
     name: 'Nodal Grievance Officer',
