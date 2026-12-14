@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/MultipleRide-Partner-1.1-v7.apk",
+      "destination": "/MultipleRide-Partner-1.1-v7-Website.apk",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/Multiple-Ride-Customer-Release.apk",
@@ -14,7 +21,7 @@
       ]
     },
     {
-      "source": "/MultipleRide-Partner-1.1-v7.apk",
+      "source": "/MultipleRide-Partner-1.1-v7-Website.apk",
       "headers": [
         {
           "key": "Content-Type",
@@ -22,7 +29,7 @@
         },
         {
           "key": "Content-Disposition",
-          "value": "attachment; filename=\"MultipleRide-Partner-1.1-v7.apk\""
+          "value": "attachment; filename=\"MultipleRide-Partner-1.1-v7-Website.apk\""
         }
       ]
     }
