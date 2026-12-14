@@ -34,7 +34,7 @@ export function HomePage() {
                 MultipleRide connects commercial hubs, local traders, and domestic shippers with verified driver-partners for punctual local pickup, direct delivery, and sequenced multi-drop transport of permitted commercial goods, materials, and parcels.
               </p>
 
-              <div className="flex flex-wrap items-center gap-4 pt-1 w-full sm:w-auto">
+              <div className="flex flex-wrap items-end gap-x-4 gap-y-3 pt-1 w-full sm:w-auto">
                 <GooglePlayButton heightClass="h-12" />
 
                 <a
