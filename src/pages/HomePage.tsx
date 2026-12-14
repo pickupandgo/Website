@@ -38,6 +38,15 @@ export function HomePage() {
                 <GooglePlayButton heightClass="h-12" />
 
                 <a
+                  href={siteConfig.driverApkDownloadUrl}
+                  download
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#544ec2] px-4 py-3 text-white hover:bg-[#463fb0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#544ec2] transition-colors font-headline text-sm font-semibold"
+                >
+                  <span className="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                  <span>Download Driver APK</span>
+                </a>
+
+                <a
                   href="#services-overview"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#f1f3f9] text-[#181c20] hover:bg-[#e6e8ee] transition-all font-headline text-sm font-semibold"
                 >
