@@ -30,7 +30,7 @@ export const siteConfig = {
   },
   
   policies: {
-    privacyLastUpdated: '10 December 2026',
+    privacyLastUpdated: '22 December 2026',
     termsLastUpdated: 'September 2025',
     refundLastUpdated: 'September 2025',
     grievanceLastUpdated: 'September 2025'
